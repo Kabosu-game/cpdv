@@ -1,0 +1,12 @@
+# Autoriser l'accès à tous les fichiers dans uploads
+# Compatible Apache 2.2 et 2.4
+<IfModule mod_authz_core.c>
+    # Apache 2.4
+    Require all granted
+</IfModule>
+<IfModule !mod_authz_core.c>
+    # Apache 2.2
+    Order allow,deny
+    Allow from all
+</IfModule>
+

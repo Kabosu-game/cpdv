@@ -1,0 +1,33 @@
+# Fichiers de configuration sensibles
+config/database.production.php
+config/mail.php
+.env
+
+# Fichiers d'installation (à supprimer après installation)
+install.php
+migrate.php
+
+# Logs
+*.log
+logs/
+
+# Fichiers temporaires
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Node modules (si vous utilisez npm)
+node_modules/
+
+# Fichiers de sauvegarde
+*.bak
+*.backup
+*~
+

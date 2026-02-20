@@ -1,0 +1,86 @@
+# Configuration .htaccess pour hébergeur mutualisé
+# Ce fichier est une version optimisée pour la production
+
+RewriteEngine On
+
+# NE PAS mettre RewriteBase en production (site à la racine).
+# En local uniquement, si le projet est dans un sous-dossier et que les URLs ne marchent pas,
+# décommenter et adapter : RewriteBase /copineenvoyage_vf/
+
+# Forcer HTTPS (décommentez si vous avez un certificat SSL)
+# RewriteCond %{HTTPS} off
+# RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Forcer l'utilisation de index.php en priorité
+DirectoryIndex index.php
+
+# Rediriger index.html vers la racine
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteCond %{REQUEST_URI} ^/index\.html$ [NC]
+RewriteRule ^index\.html$ / [R=301,L]
+
+# Rediriger les anciennes pages HTML vers les nouvelles routes
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteCond %{REQUEST_URI} ^/about\.html$ [NC]
+RewriteRule ^about\.html$ /a-propos [R=301,L,QSA]
+
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteCond %{REQUEST_URI} ^/contact\.html$ [NC]
+RewriteRule ^contact\.html$ /contact [R=301,L,QSA]
+
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteCond %{REQUEST_URI} ^/services\.html$ [NC]
+RewriteRule ^services\.html$ /destinations [R=301,L,QSA]
+
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteCond %{REQUEST_URI} ^/blog\.html$ [NC]
+RewriteRule ^blog\.html$ /destinations [R=301,L,QSA]
+
+# Bloquer l'accès direct aux fichiers HTML (403 Forbidden)
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteCond %{REQUEST_URI} \.html$ [NC]
+RewriteCond %{REQUEST_URI} !^/index\.html$ [NC]
+RewriteRule ^(.*)$ - [F,L]
+
+# Redirection vers index.php pour la racine
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^$ index.php?url= [L,QSA]
+
+# Redirection vers index.php pour toutes les autres requêtes (sauf fichiers statiques)
+# IMPORTANT: QSA (Query String Append) préserve les paramètres GET comme ?continent=EUROPE
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_URI} !^/index\.php [NC]
+RewriteRule ^(.*)$ index.php?url=$1 [QSA,L]
+
+# Empêcher l'accès direct aux fichiers PHP dans app/
+RewriteRule ^app/ - [F,L]
+
+# Empêcher l'accès direct aux fichiers de config
+RewriteRule ^config/ - [F,L]
+
+# Empêcher l'accès direct aux fichiers de base de données
+RewriteRule ^database/ - [F,L]
+
+# Protection des fichiers sensibles (syntaxe Apache 2.4)
+<FilesMatch "^(install\.php|migrate\.php|\.env|composer\.(json|lock))$">
+    Require all denied
+</FilesMatch>
+
+# Compression GZIP (améliore les performances)
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/json
+</IfModule>
+
+# Cache des fichiers statiques (améliore les performances)
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType image/jpg "access plus 1 year"
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType image/gif "access plus 1 year"
+    ExpiresByType image/png "access plus 1 year"
+    ExpiresByType image/webp "access plus 1 year"
+    ExpiresByType text/css "access plus 1 month"
+    ExpiresByType application/javascript "access plus 1 month"
+</IfModule>

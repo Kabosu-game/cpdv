@@ -1,0 +1,2689 @@
+/* Couleur principale du site */
+:root {
+    --bs-primary: #7D61D1 !important;
+    --bs-primary-rgb: 125, 97, 209;
+    --bs-blue: #7D61D1 !important;
+    --bs-info: #7D61D1 !important;
+    --bs-cyan: #7D61D1 !important;
+    --bs-indigo: #7D61D1 !important;
+}
+
+/* Cacher le menu utilisateur mobile sur desktop - Règle prioritaire */
+@media (min-width: 768px) {
+    #userMenuCollapse,
+    #userMenuCollapse * {
+        display: none !important;
+        visibility: hidden !important;
+        opacity: 0 !important;
+        height: 0 !important;
+        width: 0 !important;
+        overflow: hidden !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+    
+    button[data-bs-target="#userMenuCollapse"],
+    .btn[data-bs-target="#userMenuCollapse"] {
+        display: none !important;
+        visibility: hidden !important;
+        opacity: 0 !important;
+        width: 0 !important;
+        height: 0 !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+}
+
+/* Forcer toutes les couleurs bleues/cyan/indigo/info à utiliser #7D61D1 */
+.btn-info,
+.bg-info,
+.text-info,
+.border-info,
+.btn-cyan,
+.bg-cyan,
+.text-cyan,
+.border-cyan,
+.btn-blue,
+.bg-blue,
+.text-blue,
+.border-blue {
+    background-color: #7D61D1 !important;
+    border-color: #7D61D1 !important;
+    color: #7D61D1 !important;
+}
+
+.btn-info:hover,
+.btn-info:focus,
+.btn-info:active {
+    background-color: #6a4fb8 !important;
+    border-color: #6a4fb8 !important;
+}
+
+/* FORCER #7D61D1 sur TOUS les boutons primary - Règles très spécifiques */
+/* Règle universelle pour tous les éléments avec btn-primary */
+[class*="btn-primary"],
+[class*="btn-primary"]:not(.btn-outline-primary) {
+    background-color: #7D61D1 !important;
+    border-color: #7D61D1 !important;
+}
+
+[class*="btn-primary"]:not(.btn-outline-primary):hover,
+[class*="btn-primary"]:not(.btn-outline-primary):focus,
+[class*="btn-primary"]:not(.btn-outline-primary):active {
+    background-color: #6a4fb8 !important;
+    border-color: #6a4fb8 !important;
+}
+
+/* FORCER #7D61D1 sur TOUS les boutons outline-primary */
+.btn-outline-primary,
+[class*="btn-outline-primary"],
+button.btn-outline-primary,
+a.btn-outline-primary,
+input.btn-outline-primary,
+.btn.btn-outline-primary,
+button.btn.btn-outline-primary,
+a.btn.btn-outline-primary,
+input.btn.btn-outline-primary,
+.btn-outline-primary.w-100,
+.btn-outline-primary.py-3,
+.btn-outline-primary.rounded-pill,
+.btn-outline-primary.w-100.py-3.rounded-pill {
+    color: #7D61D1 !important;
+    border-color: #7D61D1 !important;
+    background-color: transparent !important;
+}
+
+.btn-outline-primary:hover,
+[class*="btn-outline-primary"]:hover,
+button.btn-outline-primary:hover,
+a.btn-outline-primary:hover,
+input.btn-outline-primary:hover,
+.btn.btn-outline-primary:hover,
+button.btn.btn-outline-primary:hover,
+a.btn.btn-outline-primary:hover,
+input.btn.btn-outline-primary:hover,
+.btn-outline-primary.w-100:hover,
+.btn-outline-primary.py-3:hover,
+.btn-outline-primary.rounded-pill:hover,
+.btn-outline-primary.w-100.py-3.rounded-pill:hover {
+    color: #ffffff !important;
+    border-color: #7D61D1 !important;
+    background-color: #7D61D1 !important;
+}
+
+.btn-outline-primary:focus,
+[class*="btn-outline-primary"]:focus,
+button.btn-outline-primary:focus,
+a.btn-outline-primary:focus,
+input.btn-outline-primary:focus,
+.btn.btn-outline-primary:focus,
+button.btn.btn-outline-primary:focus,
+a.btn.btn-outline-primary:focus,
+input.btn.btn-outline-primary:focus {
+    color: #ffffff !important;
+    border-color: #7D61D1 !important;
+    background-color: #7D61D1 !important;
+    box-shadow: 0 0 0 0.25rem rgba(125, 97, 209, 0.5) !important;
+}
+
+.btn-outline-primary:active,
+[class*="btn-outline-primary"]:active,
+button.btn-outline-primary:active,
+a.btn-outline-primary:active,
+input.btn-outline-primary:active,
+.btn.btn-outline-primary:active,
+button.btn.btn-outline-primary:active,
+a.btn.btn-outline-primary:active,
+input.btn.btn-outline-primary:active {
+    color: #ffffff !important;
+    border-color: #6a4fb8 !important;
+    background-color: #6a4fb8 !important;
+}
+
+/* FORCER #7D61D1 sur TOUS les boutons primary - Règles très spécifiques */
+.btn-primary,
+button.btn-primary,
+a.btn-primary,
+input.btn-primary,
+.btn.btn-primary,
+button.btn.btn-primary,
+a.btn.btn-primary,
+input.btn.btn-primary,
+.btn-primary.rounded-pill,
+.btn.btn-primary.rounded-pill,
+button.btn-primary.rounded-pill,
+a.btn-primary.rounded-pill,
+.btn-primary.py-3,
+.btn-primary.px-5,
+.btn-primary.mt-2,
+.btn-primary.rounded-pill.py-3,
+.btn-primary.rounded-pill.px-5,
+.btn-primary.rounded-pill.mt-2,
+.btn.btn-primary.rounded-pill.py-3.px-5.mt-2 {
+    background-color: #7D61D1 !important;
+    border-color: #7D61D1 !important;
+    color: #ffffff !important;
+}
+
+.btn-primary:hover,
+button.btn-primary:hover,
+a.btn-primary:hover,
+input.btn-primary:hover,
+.btn.btn-primary:hover,
+button.btn.btn-primary:hover,
+a.btn.btn-primary:hover,
+input.btn.btn-primary:hover,
+.btn-primary.rounded-pill:hover,
+.btn.btn-primary.rounded-pill:hover,
+button.btn-primary.rounded-pill:hover,
+a.btn-primary.rounded-pill:hover {
+    background-color: #6a4fb8 !important;
+    border-color: #6a4fb8 !important;
+    color: #ffffff !important;
+}
+
+.btn-primary:focus,
+button.btn-primary:focus,
+a.btn-primary:focus,
+input.btn-primary:focus,
+.btn.btn-primary:focus,
+button.btn.btn-primary:focus,
+a.btn.btn-primary:focus,
+input.btn.btn-primary:focus,
+.btn-primary.rounded-pill:focus,
+.btn.btn-primary.rounded-pill:focus {
+    background-color: #6a4fb8 !important;
+    border-color: #6a4fb8 !important;
+    color: #ffffff !important;
+    box-shadow: 0 0 0 0.25rem rgba(125, 97, 209, 0.5) !important;
+}
+
+.btn-primary:active,
+button.btn-primary:active,
+a.btn-primary:active,
+input.btn-primary:active,
+.btn.btn-primary:active,
+button.btn.btn-primary:active,
+a.btn.btn-primary:active,
+input.btn.btn-primary:active,
+.btn-primary.active,
+.btn-primary.rounded-pill:active {
+    background-color: #5d439f !important;
+    border-color: #5d439f !important;
+    color: #ffffff !important;
+}
+
+/* Forcer aussi les badges et backgrounds primary */
+.bg-primary,
+.badge.bg-primary {
+    background-color: #7D61D1 !important;
+}
+
+.text-primary {
+    color: #7D61D1 !important;
+}
+
+.border-primary {
+    border-color: #7D61D1 !important;
+}
+
+/* Prévention du débordement horizontal global */
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow-x: hidden !important;
+}
+
+/* Suppression de la bordure du menu hamburger partout */
+.navbar-toggler,
+.navbar-toggler:hover,
+.navbar-toggler:focus,
+.navbar-toggler:active,
+.navbar-toggler:focus-visible,
+.navbar-toggler:not(:disabled):not(.disabled) {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* Header opaque sur toutes les pages */
+.navbar-light {
+    background: #fff !important;
+    z-index: 10000 !important;
+    position: relative;
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+
+.container-fluid.position-relative.p-0 {
+    background: #fff !important;
+    z-index: 10000 !important;
+    position: relative;
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+    isolation: isolate;
+}
+
+/* Dropdown menu - Solution simple et efficace */
+.navbar .dropdown-menu {
+    z-index: 10002 !important;
+}
+
+.dropdown-menu {
+    z-index: 10002 !important;
+}
+
+/* FORCER l'affichage des mega menus avec la classe show - RÈGLES ULTRA SPÉCIFIQUES */
+.mega-menu.show,
+.mega-menu-collections.show,
+.mega-menu-destinations.show,
+#collectionsMegaMenu.show,
+#destinationsMegaMenu.show,
+.dropdown-menu.mega-menu.show,
+.navbar .dropdown-menu.mega-menu.show,
+.nav-item.dropdown .mega-menu.show,
+.navbar .nav-item.dropdown .mega-menu.show,
+.navbar .nav-item.dropdown.collections-dropdown .mega-menu.show,
+.navbar .nav-item.dropdown.destinations-dropdown .mega-menu.show,
+.dropdown-menu.mega-menu.show,
+.dropdown-menu#collectionsMegaMenu.show,
+.dropdown-menu#destinationsMegaMenu.show,
+.navbar-nav .dropdown-menu.mega-menu.show,
+.navbar .navbar-nav .dropdown-menu.mega-menu.show,
+.navbar-collapse .dropdown-menu.mega-menu.show {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+    position: fixed !important;
+}
+
+/* Mega Menu Styles - Desktop uniquement */
+@media (min-width: 992px) {
+    .mega-menu {
+        border: none !important;
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15) !important;
+        border-radius: 15px !important;
+        margin-top: 15px !important;
+        background: #fff !important;
+        width: 95vw !important;
+        max-width: 1200px !important;
+        min-width: 900px !important;
+        z-index: 99999 !important;
+        overflow: hidden !important;
+        padding: 0 !important;
+        position: fixed !important;
+    }
+    
+    /* Amélioration de l'espacement interne */
+    .mega-menu .container-fluid {
+        padding: 0 !important;
+    }
+    
+    .mega-menu .row {
+        margin: 0 !important;
+    }
+    
+    /* Colonne gauche - Liste des collections/continents */
+    .mega-menu .col-md-4 {
+        padding: 30px 25px !important;
+        background: #fafafa !important;
+        border-right: 1px solid #e9ecef !important;
+    }
+    
+    /* Colonne centrale */
+    .mega-menu .col-md-5 {
+        padding: 30px 25px !important;
+        background: #fff !important;
+        border-right: 1px solid #e9ecef !important;
+    }
+    
+    /* Colonne droite */
+    .mega-menu .col-md-3 {
+        padding: 30px 25px !important;
+        background: #fafafa !important;
+    }
+    
+    /* Style des items de collection/continent */
+    .mega-menu .collection-item,
+    .mega-menu .continent-item {
+        padding: 15px 20px !important;
+        margin-bottom: 8px !important;
+        border-radius: 8px !important;
+        transition: all 0.3s ease !important;
+        border: 1px solid transparent !important;
+    }
+    
+    .mega-menu .collection-item:hover,
+    .mega-menu .continent-item:hover {
+        background: rgba(125, 97, 209, 0.08) !important;
+        border-color: rgba(125, 97, 209, 0.2) !important;
+        transform: translateX(5px) !important;
+    }
+    
+    .mega-menu .collection-item.active,
+    .mega-menu .continent-item.active {
+        background: rgba(125, 97, 209, 0.12) !important;
+        border-color: rgba(125, 97, 209, 0.3) !important;
+    }
+    
+    .mega-menu .collection-item a,
+    .mega-menu .continent-item a {
+        text-decoration: none !important;
+        color: var(--bs-dark) !important;
+        font-weight: 500 !important;
+        display: flex !important;
+        align-items: center !important;
+    }
+    
+    .mega-menu .collection-item a i,
+    .mega-menu .continent-item a i {
+        font-size: 1.3rem !important;
+        color: #7D61D1 !important;
+        margin-right: 15px !important;
+        width: 24px !important;
+        text-align: center !important;
+    }
+    
+    .mega-menu .collection-item:hover a,
+    .mega-menu .continent-item:hover a {
+        color: #7D61D1 !important;
+    }
+    
+    /* Style des titres dans la colonne centrale */
+    .mega-menu .collection-details h6,
+    .mega-menu .countries-list h6 {
+        font-size: 1.4rem !important;
+        font-weight: 700 !important;
+        color: #7D61D1 !important;
+        margin-bottom: 20px !important;
+        padding-bottom: 15px !important;
+        border-bottom: 2px solid rgba(125, 97, 209, 0.2) !important;
+    }
+    
+    .mega-menu .collection-details h6 i,
+    .mega-menu .countries-list h6 i {
+        margin-right: 10px !important;
+    }
+    
+    /* Style des descriptions */
+    .mega-menu .collection-details p {
+        font-size: 1rem !important;
+        line-height: 1.7 !important;
+        color: #6c757d !important;
+        margin-bottom: 25px !important;
+    }
+    
+    /* Style des listes de pays */
+    .mega-menu .countries-list ul {
+        padding-left: 0 !important;
+    }
+    
+    .mega-menu .countries-list li {
+        padding: 10px 0 !important;
+        border-bottom: 1px solid #f0f0f0 !important;
+    }
+    
+    .mega-menu .countries-list li:last-child {
+        border-bottom: none !important;
+    }
+    
+    .mega-menu .countries-list li a {
+        color: var(--bs-dark) !important;
+        text-decoration: none !important;
+        font-weight: 500 !important;
+        transition: all 0.2s ease !important;
+        display: flex !important;
+        align-items: center !important;
+    }
+    
+    .mega-menu .countries-list li a:hover {
+        color: #7D61D1 !important;
+        padding-left: 5px !important;
+    }
+    
+    .mega-menu .countries-list li a i {
+        color: #7D61D1 !important;
+        margin-right: 10px !important;
+        font-size: 0.9rem !important;
+    }
+    
+    /* Style des images */
+    .mega-menu .collection-image {
+        border-radius: 10px !important;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1) !important;
+        transition: transform 0.3s ease !important;
+    }
+    
+    .mega-menu .collection-image:hover {
+        transform: scale(1.05) !important;
+    }
+    
+    /* Style des placeholders */
+    .mega-menu .collections-placeholder,
+    .mega-menu .countries-placeholder {
+        min-height: 400px !important;
+    }
+    
+    .mega-menu .collections-placeholder i,
+    .mega-menu .countries-placeholder i {
+        color: #dee2e6 !important;
+        margin-bottom: 20px !important;
+    }
+    
+    .mega-menu .collections-placeholder p,
+    .mega-menu .countries-placeholder p {
+        color: #adb5bd !important;
+        font-size: 1.1rem !important;
+    }
+    
+    /* Style des boutons */
+    .mega-menu .btn-primary {
+        padding: 12px 30px !important;
+        font-weight: 600 !important;
+        border-radius: 25px !important;
+        transition: all 0.3s ease !important;
+    }
+    
+    .mega-menu .btn-primary:hover {
+        transform: translateY(-2px) !important;
+        box-shadow: 0 5px 15px rgba(125, 97, 209, 0.3) !important;
+    }
+}
+
+/* Séparation stricte des deux menus */
+.mega-menu-collections,
+#collectionsMegaMenu {
+    z-index: 99999 !important;
+    position: fixed !important;
+}
+
+.mega-menu-destinations,
+#destinationsMegaMenu {
+    z-index: 99999 !important;
+    position: fixed !important;
+}
+
+/* Empêcher absolument l'affichage simultané */
+.mega-menu-collections.show ~ * .mega-menu-destinations,
+.mega-menu-destinations.show ~ * .mega-menu-collections,
+#collectionsMegaMenu.show ~ * #destinationsMegaMenu,
+#destinationsMegaMenu.show ~ * #collectionsMegaMenu {
+    display: none !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+    max-height: 0 !important;
+    overflow: hidden !important;
+}
+
+/* Forcer l'affichage du mega menu - surcharger Bootstrap */
+
+.mega-menu .list-unstyled li a {
+    padding: 8px 10px;
+    display: block;
+    border-radius: 5px;
+    margin-bottom: 4px;
+}
+
+.mega-menu .list-unstyled li a:hover {
+    color: inherit !important;
+    background-color: transparent !important;
+    padding-left: 10px;
+    padding-right: 10px;
+    transform: none;
+}
+
+.mega-menu h6 {
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+/* Styles pour les continents dans le mega menu */
+.mega-menu .continent-item,
+.mega-menu .collection-item {
+    cursor: pointer;
+}
+
+.mega-menu .continent-item:hover,
+.mega-menu .collection-item:hover {
+    background-color: transparent !important;
+}
+
+.mega-menu .continent-item:hover a,
+.mega-menu .collection-item:hover a {
+    color: inherit !important;
+}
+
+.mega-menu .continent-item.active,
+.mega-menu .collection-item.active {
+    background-color: transparent !important;
+}
+
+.mega-menu .continent-item.active a,
+.mega-menu .collection-item.active a {
+    color: inherit !important;
+}
+
+.mega-menu .countries-list,
+.mega-menu .collection-details {
+    animation: none;
+}
+
+.mega-menu .countries-placeholder,
+.mega-menu .collections-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 300px;
+}
+
+/* Mega Menu - Desktop */
+@media (min-width: 992px) {
+    /* Le navbar doit avoir position relative pour que le mega menu soit positionné correctement */
+    .navbar.navbar-expand-lg {
+        position: relative !important;
+    }
+    
+    .navbar .nav-item.dropdown.destinations-dropdown {
+        position: relative !important;
+    }
+    
+    .navbar .nav-item.dropdown.destinations-dropdown .mega-menu {
+        display: none !important;
+        position: fixed !important;
+        z-index: 99999 !important;
+        opacity: 0 !important;
+        visibility: hidden !important;
+        pointer-events: none !important;
+    }
+    
+    /* Afficher le menu avec la classe show (géré par JavaScript) */
+    .navbar .nav-item.dropdown.destinations-dropdown .mega-menu.show,
+    .navbar .nav-item.dropdown.destinations-dropdown .mega-menu.show.show {
+        display: block !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        pointer-events: auto !important;
+        position: fixed !important;
+    }
+    
+    /* Afficher aussi au survol (fallback CSS) - seulement si pas ouvert par clic */
+    .navbar .nav-item.dropdown.destinations-dropdown:hover .mega-menu:not(.show) {
+        display: block !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        pointer-events: auto !important;
+    }
+    
+    /* S'assurer que le dropdown reste visible au survol du container */
+    .navbar .nav-item.dropdown.destinations-dropdown:hover .dropdown-toggle::after {
+        transform: rotate(180deg);
+    }
+    
+    /* Styles spécifiques pour le menu Collections */
+    .navbar .nav-item.dropdown.collections-dropdown {
+        position: relative !important;
+    }
+    
+    .navbar .nav-item.dropdown.collections-dropdown .mega-menu {
+        display: none !important;
+        position: fixed !important;
+        z-index: 99999 !important;
+        opacity: 0 !important;
+        visibility: hidden !important;
+        pointer-events: none !important;
+    }
+    
+    /* Afficher le menu Collections avec la classe show (géré par JavaScript) */
+    .navbar .nav-item.dropdown.collections-dropdown .mega-menu.show,
+    .navbar .nav-item.dropdown.collections-dropdown .mega-menu.show.show {
+        display: block !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        pointer-events: auto !important;
+        position: fixed !important;
+    }
+    
+    /* Afficher aussi au survol (fallback CSS) - seulement si pas ouvert par clic */
+    .navbar .nav-item.dropdown.collections-dropdown:hover .mega-menu:not(.show) {
+        display: block !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        pointer-events: auto !important;
+    }
+    
+    /* S'assurer que le dropdown Collections reste visible au survol du container */
+    .navbar .nav-item.dropdown.collections-dropdown:hover .dropdown-toggle::after {
+        transform: rotate(180deg);
+    }
+    
+    /* Empêcher l'affichage simultané des deux menus - géré par JavaScript */
+    /* Le JavaScript ferme automatiquement un menu quand l'autre s'ouvre */
+}
+
+/* Mega Menu - Mobile */
+@media (max-width: 991.98px) {
+    /* Cacher complètement les menus déroulants sur mobile - utiliser des liens simples */
+    @media (max-width: 991.98px) {
+        .collections-dropdown,
+        .destinations-dropdown,
+        .mega-menu,
+        .mega-menu-collections,
+        .mega-menu-destinations,
+        #collectionsMegaMenu,
+        #destinationsMegaMenu,
+        .sticky-top .collections-dropdown,
+        .sticky-top .destinations-dropdown,
+        .sticky-top .mega-menu,
+        .sticky-top.navbar-light .collections-dropdown,
+        .sticky-top.navbar-light .destinations-dropdown,
+        .sticky-top.navbar-light .mega-menu {
+            display: none !important;
+            visibility: hidden !important;
+            opacity: 0 !important;
+            pointer-events: none !important;
+            height: 0 !important;
+            overflow: hidden !important;
+        }
+    }
+    
+    /* Cacher les liens mobiles sur desktop */
+    @media (min-width: 992px) {
+        .mobile-menu-link,
+        .nav-link.d-lg-none,
+        .navbar-nav .mobile-menu-link,
+        .navbar-nav .nav-link.d-lg-none,
+        .sticky-top .mobile-menu-link,
+        .sticky-top .nav-link.d-lg-none,
+        .sticky-top.navbar-light .mobile-menu-link,
+        .sticky-top.navbar-light .nav-link.d-lg-none {
+            display: none !important;
+            visibility: hidden !important;
+            opacity: 0 !important;
+            height: 0 !important;
+            width: 0 !important;
+            padding: 0 !important;
+            margin: 0 !important;
+            overflow: hidden !important;
+        }
+    }
+    
+    /* Style amélioré pour les liens Collections et Destinations sur mobile */
+    @media (max-width: 991.98px) {
+        /* S'assurer que les liens simples sont visibles sur mobile */
+        .navbar-nav .nav-link.d-lg-none {
+            display: block !important;
+        }
+        
+        .mobile-menu-link {
+            display: flex !important;
+            align-items: center !important;
+            padding: 12px 20px !important;
+            margin: 8px 15px !important;
+            border-radius: 10px !important;
+            background: linear-gradient(135deg, rgba(125, 97, 209, 0.1) 0%, rgba(125, 97, 209, 0.05) 100%) !important;
+            border: 2px solid rgba(125, 97, 209, 0.2) !important;
+            color: var(--bs-dark) !important;
+            font-weight: 600 !important;
+            font-size: 1rem !important;
+            text-decoration: none !important;
+            transition: all 0.3s ease !important;
+            box-shadow: 0 2px 8px rgba(125, 97, 209, 0.1) !important;
+        }
+        
+        .mobile-menu-link i {
+            font-size: 1.2rem !important;
+            color: #7D61D1 !important;
+            transition: all 0.3s ease !important;
+        }
+        
+        .mobile-menu-link:hover {
+            background: linear-gradient(135deg, rgba(125, 97, 209, 0.2) 0%, rgba(125, 97, 209, 0.1) 100%) !important;
+            border-color: #7D61D1 !important;
+            color: #7D61D1 !important;
+            transform: translateY(-2px) !important;
+            box-shadow: 0 4px 12px rgba(125, 97, 209, 0.2) !important;
+        }
+        
+        .mobile-menu-link:hover i {
+            color: #7D61D1 !important;
+            transform: scale(1.1) !important;
+        }
+        
+        .mobile-menu-link.active {
+            background: linear-gradient(135deg, #7D61D1 0%, #6a4fb8 100%) !important;
+            border-color: #7D61D1 !important;
+            color: #ffffff !important;
+            box-shadow: 0 4px 15px rgba(125, 97, 209, 0.3) !important;
+        }
+        
+        .mobile-menu-link.active i {
+            color: #ffffff !important;
+        }
+        
+        .mobile-menu-link:active {
+            transform: translateY(0) !important;
+            box-shadow: 0 2px 6px rgba(125, 97, 209, 0.2) !important;
+        }
+        
+        .navbar-nav.ms-auto {
+            width: 100% !important;
+        }
+        
+        .navbar-nav.ms-auto .mobile-menu-link {
+            width: calc(100% - 30px) !important;
+            margin-left: 15px !important;
+            margin-right: 15px !important;
+        }
+        
+        /* Espacement entre les liens */
+        .navbar-nav.ms-auto .mobile-menu-link + .mobile-menu-link {
+            margin-top: 0 !important;
+        }
+        
+        /* Style du bouton de recherche sur mobile */
+        .navbar-collapse .btn-primary[data-bs-target="#searchModal"],
+        .navbar-collapse .btn[data-bs-target="#searchModal"] {
+            margin: 15px !important;
+            width: calc(100% - 30px) !important;
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+        }
+    }
+    
+    /* Ancien code pour référence - maintenant inutile car on cache les menus */
+    .mega-menu {
+        position: relative !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: auto !important;
+        left: 0 !important;
+        right: 0 !important;
+        transform: none !important;
+        margin-top: 10px !important;
+        margin-bottom: 10px !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1) !important;
+        border-radius: 8px !important;
+        padding: 0.5rem 0 !important;
+        background: #fff !important;
+        border: 1px solid #dee2e6 !important;
+        overflow-x: hidden !important;
+        overflow-y: auto !important;
+    }
+    
+    /* Masquer ABSOLUMENT les colonnes centrales et droites sur mobile/tablette */
+    .mega-menu .mega-menu-center,
+    .mega-menu .mega-menu-right,
+    .mega-menu .col-md-5,
+    .mega-menu .col-md-3 {
+        display: none !important;
+        visibility: hidden !important;
+        width: 0 !important;
+        height: 0 !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        overflow: hidden !important;
+    }
+    
+    /* Transformer la colonne gauche en menu simple */
+    .mega-menu .row {
+        margin: 0 !important;
+        flex-direction: column !important;
+    }
+    
+    .mega-menu .col-md-4 {
+        width: 100% !important;
+        max-width: 100% !important;
+        flex: 0 0 100% !important;
+        border-right: none !important;
+        padding: 0 !important;
+    }
+    
+    .mega-menu .col-md-4 .p-4 {
+        padding: 0.5rem 0 !important;
+    }
+    
+    /* Container fluid sur mobile */
+    .mega-menu .container-fluid {
+        padding: 0 !important;
+        margin: 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+    
+    /* Style des items comme un menu déroulant simple */
+    .mega-menu .collection-item,
+    .mega-menu .continent-item {
+        margin-bottom: 0 !important;
+        padding: 0.75rem 1.5rem !important;
+        border: none !important;
+        border-radius: 0 !important;
+        border-bottom: 1px solid #f0f0f0 !important;
+        background: transparent !important;
+    }
+    
+    .mega-menu .collection-item:last-child,
+    .mega-menu .continent-item:last-child {
+        border-bottom: none !important;
+    }
+    
+    .mega-menu .collection-item a,
+    .mega-menu .continent-item a {
+        padding: 0 !important;
+        color: var(--bs-dark) !important;
+        text-decoration: none !important;
+        display: flex !important;
+        align-items: center !important;
+        transition: background-color 0.2s ease !important;
+        width: 100% !important;
+    }
+    
+    .mega-menu .collection-item:hover,
+    .mega-menu .continent-item:hover {
+        background-color: rgba(125, 97, 209, 0.1) !important;
+    }
+    
+    .mega-menu .collection-item:hover a,
+    .mega-menu .continent-item:hover a {
+        color: var(--bs-primary) !important;
+    }
+    
+    /* Cacher les placeholders et détails sur mobile */
+    .mega-menu .collections-placeholder,
+    .mega-menu .countries-placeholder,
+    .mega-menu .collection-image-placeholder,
+    .mega-menu .collection-details,
+    .mega-menu .countries-list,
+    .mega-menu .collections-container,
+    .mega-menu .countries-container {
+        display: none !important;
+    }
+    
+    /* Ajuster les icônes sur mobile */
+    .mega-menu .fa-lg {
+        font-size: 1.2rem !important;
+    }
+    
+    /* Gestion de l'affichage du menu */
+    .navbar .nav-item.dropdown .mega-menu {
+        display: none !important;
+        opacity: 0 !important;
+        visibility: hidden !important;
+        pointer-events: none !important;
+    }
+    
+    .navbar .nav-item.dropdown .mega-menu.show {
+        display: block !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        pointer-events: auto !important;
+    }
+    
+        /* Empêcher ABSOLUMENT l'affichage simultané des deux menus sur mobile */
+    .mega-menu-collections.show ~ * .mega-menu-destinations,
+    .mega-menu-destinations.show ~ * .mega-menu-collections,
+    #collectionsMegaMenu.show ~ * #destinationsMegaMenu,
+    #destinationsMegaMenu.show ~ * #collectionsMegaMenu,
+    .navbar .nav-item.dropdown.destinations-dropdown .mega-menu.show ~ * .collections-dropdown .mega-menu,
+    .navbar .nav-item.dropdown.collections-dropdown .mega-menu.show ~ * .destinations-dropdown .mega-menu,
+    .destinations-dropdown .mega-menu.show + * .collections-dropdown .mega-menu,
+    .collections-dropdown .mega-menu.show + * .destinations-dropdown .mega-menu {
+        display: none !important;
+        opacity: 0 !important;
+        visibility: hidden !important;
+        pointer-events: none !important;
+        max-height: 0 !important;
+        overflow: hidden !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    
+    /* Règle globale : si Collections est ouvert, Destinations doit être fermé */
+    .mega-menu-collections.show ~ .destinations-dropdown .mega-menu,
+    #collectionsMegaMenu.show ~ .destinations-dropdown .mega-menu,
+    .collections-dropdown .mega-menu.show ~ .destinations-dropdown .mega-menu {
+        display: none !important;
+        opacity: 0 !important;
+        visibility: hidden !important;
+        pointer-events: none !important;
+        max-height: 0 !important;
+    }
+    
+    /* Règle globale : si Destinations est ouvert, Collections doit être fermé */
+    .mega-menu-destinations.show ~ .collections-dropdown .mega-menu,
+    #destinationsMegaMenu.show ~ .collections-dropdown .mega-menu,
+    .destinations-dropdown .mega-menu.show ~ .collections-dropdown .mega-menu {
+        display: none !important;
+        opacity: 0 !important;
+        visibility: hidden !important;
+        pointer-events: none !important;
+        max-height: 0 !important;
+    }
+    
+    /* S'assurer qu'un seul menu peut être visible à la fois */
+    .navbar .nav-item.dropdown .mega-menu.show + .navbar .nav-item.dropdown .mega-menu {
+        display: none !important;
+    }
+    
+    /* S'assurer que les menus ne se chevauchent pas */
+    .navbar .nav-item.dropdown.destinations-dropdown,
+    .navbar .nav-item.dropdown.collections-dropdown {
+        position: relative !important;
+        z-index: auto !important;
+        margin-bottom: 0 !important;
+        width: 100% !important;
+    }
+    
+    /* Espacement entre les items de menu sur mobile */
+    .navbar .nav-item.dropdown {
+        margin-bottom: 0 !important;
+        width: 100% !important;
+    }
+    
+    /* Quand un menu est ouvert, s'assurer que l'autre est fermé */
+    .navbar .nav-item.dropdown.destinations-dropdown .mega-menu.show {
+        z-index: 10001 !important;
+        margin-bottom: 15px !important;
+        position: relative !important;
+        display: block !important;
+    }
+    
+    .navbar .nav-item.dropdown.collections-dropdown .mega-menu.show {
+        z-index: 10001 !important;
+        margin-bottom: 15px !important;
+        position: relative !important;
+        display: block !important;
+    }
+    
+    /* Forcer la fermeture de l'autre menu quand un est ouvert */
+    .destinations-dropdown .mega-menu.show ~ .collections-dropdown .mega-menu,
+    .collections-dropdown .mega-menu.show ~ .destinations-dropdown .mega-menu {
+        display: none !important;
+    }
+    
+    /* S'assurer que les nav-links prennent toute la largeur sur mobile */
+    .navbar .nav-item.dropdown .nav-link {
+        width: 100% !important;
+        text-align: left !important;
+        padding: 0.75rem 1rem !important;
+    }
+    
+    /* Forcer la fermeture visuelle de l'autre menu quand un est ouvert */
+    .navbar .nav-item.dropdown.destinations-dropdown .mega-menu.show + * .collections-dropdown .mega-menu,
+    .navbar .nav-item.dropdown.collections-dropdown .mega-menu.show + * .destinations-dropdown .mega-menu {
+        display: none !important;
+        opacity: 0 !important;
+        visibility: hidden !important;
+        pointer-events: none !important;
+        max-height: 0 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    
+}
+
+/* S'assurer que les sections principales sont en dessous */
+.container-fluid.about,
+.container-fluid.bg-light,
+.container-fluid.blog,
+.container-fluid.service,
+.hero-section {
+    position: static !important;
+    z-index: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    margin-top: 0 !important;
+    overflow: visible !important;
+}
+
+/* Hero Section Styles */
+.hero-image {
+    min-height: 70vh;
+    height: 70vh;
+    object-fit: cover;
+    object-position: center center;
+    width: 100%;
+    display: block;
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+    image-rendering: high-quality;
+    position: relative;
+    z-index: 0;
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        position: static !important;
+        z-index: 0 !important;
+    }
+    
+    .hero-image {
+        min-height: 35vh !important;
+        height: 35vh !important;
+        object-fit: cover;
+        object-position: center center;
+        width: 100% !important;
+        max-width: 100% !important;
+        display: block;
+        position: relative !important;
+        z-index: 0 !important;
+    }
+}
+
+/* Video Section Styles */
+.video-wrapper video {
+    min-height: 80vh;
+    height: 80vh;
+    object-fit: cover;
+}
+
+/*** Spinner Start ***/
+/*** Spinner ***/
+#spinner {
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .5s ease-out, visibility 0s linear .5s;
+    z-index: 99999;
+}
+
+#spinner.show {
+    transition: opacity .5s ease-out, visibility 0s linear 0s;
+    visibility: visible;
+    opacity: 1;
+}
+/*** Spinner End ***/
+
+.back-to-top {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+    display: flex;
+    width: 45px;
+    height: 45px;
+    align-items: center;
+    justify-content: center;
+    transition: 0.5s;
+    z-index: 99;
+}
+
+/*** Button Start ***/
+.btn {
+    font-weight: 600;
+    transition: .5s;
+}
+
+.btn-square {
+    width: 32px;
+    height: 32px;
+}
+
+.btn-sm-square {
+    width: 34px;
+    height: 34px;
+}
+
+.btn-md-square {
+    width: 44px;
+    height: 44px;
+}
+
+.btn-lg-square {
+    width: 56px;
+    height: 56px;
+}
+
+.btn-square,
+.btn-sm-square,
+.btn-md-square,
+.btn-lg-square {
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: normal;
+    border-radius: 50%;
+}
+
+.btn.btn-primary {
+    box-shadow: inset 0 0 0 0 var(--bs-primary);
+    background-color: #7D61D1 !important;
+    border-color: #7D61D1 !important;
+    color: #ffffff !important;
+}
+
+.btn.btn-primary:hover {
+    box-shadow: inset 300px 0 0 0 var(--bs-light) !important;
+    color: var(--bs-primary) !important;
+    background-color: #6a4fb8 !important;
+    border-color: #6a4fb8 !important;
+}
+
+.btn.btn-light {
+    box-shadow: inset 0 0 0 0 var(--bs-primary);
+}
+
+.btn.btn-light:hover {
+    box-shadow: inset 300px 0 0 0 var(--bs-primary);
+    color: var(--bs-light) !important;
+}
+
+.btn-hover {
+    transition: 0.5s;
+}
+
+.btn-hover:hover {
+    color: var(--bs-secondary) !important;
+}
+
+/*** Section Title Start ***/
+.section-title {
+    position: relative;
+    display: inline-block;
+    text-transform: uppercase;
+    color: var(--bs-primary);
+}
+
+.section-title::before {
+    content: "";
+    width: 50px;
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    margin-right: -50px;
+    border: 1px solid var(--bs-primary) !important;
+}
+
+.section-title::after {
+    content: "";
+    width: 50px;
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    margin-left: -50px;
+    border: 1px solid var(--bs-primary) !important;
+}
+
+
+/*** Topbar Start ***/
+.fixed-top .container {
+    transition: 0.5s;
+}
+
+.topbar {
+    padding: 2px 10px 2px 20px;
+    background: var(--bs-primary) !important;
+}
+
+.topbar a,
+.topbar a i {
+    transition: 0.5s;
+}
+
+.topbar a:hover,
+.topbar a i:hover {
+    color: var(--bs-secondary) !important;
+}
+
+
+/* Topbar visible sur tous les écrans */
+@media (max-width: 768px) {
+    .topbar {
+        padding: 2px 5px;
+    }
+    
+    .topbar .btn-sm-square {
+        width: 30px;
+        height: 30px;
+    }
+    
+    .topbar small {
+        font-size: 0.75rem;
+    }
+}
+/*** Topbar End ***/
+
+
+/*** Navbar ***/
+.navbar-light .navbar-nav .nav-item {
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-light .navbar-nav .nav-link {
+    font-family: 'Roboto', sans-serif;
+    position: relative;
+    padding: 35px 15px;
+    margin: 0;
+    color: var(--bs-dark) !important;
+    font-size: 17px;
+    font-weight: 400;
+    outline: none;
+    display: block;
+}
+
+/* Style pour le span "Destinations" qui remplace le lien */
+.navbar-light .navbar-nav .nav-link span.dropdown-toggle,
+.navbar-light .navbar-nav .nav-link#collectionsDropdown,
+.navbar-light .navbar-nav .nav-link#destinationsDropdown,
+#collectionsDropdown,
+#destinationsDropdown {
+    font-family: 'Roboto', sans-serif;
+    position: relative;
+    padding: 35px 20px !important;
+    margin: 0;
+    color: var(--bs-dark) !important;
+    font-weight: 600 !important;
+    font-size: 1rem !important;
+    transition: all 0.3s ease !important;
+    outline: none;
+    display: block;
+    cursor: pointer !important;
+    pointer-events: auto !important;
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+}
+
+/* Forcer les spans à être cliquables */
+span#collectionsDropdown,
+span#destinationsDropdown,
+.navbar .nav-item.dropdown .nav-link.dropdown-toggle {
+    display: block !important;
+    cursor: pointer !important;
+    pointer-events: auto !important;
+    user-select: none !important;
+}
+
+/* Style amélioré pour les liens Collections et Destinations sur desktop */
+@media (min-width: 992px) {
+    #collectionsDropdown:hover,
+    #destinationsDropdown:hover {
+        color: #7D61D1 !important;
+    }
+    
+    #collectionsDropdown.active,
+    #destinationsDropdown.active {
+        color: #7D61D1 !important;
+        position: relative;
+    }
+    
+    #collectionsDropdown.active::after,
+    #destinationsDropdown.active::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 60%;
+        height: 3px;
+        background: #7D61D1;
+        border-radius: 2px;
+    }
+    
+    /* S'assurer qu'aucun menu utilisateur n'apparaît dans la navbar principale sur desktop */
+    .navbar-collapse .navbar-nav .nav-item.dropdown:not(.collections-dropdown):not(.destinations-dropdown),
+    .navbar-collapse .navbar-nav .nav-link[href*="dashboard"],
+    .navbar-collapse .navbar-nav .nav-link[href*="profil"],
+    .navbar-collapse .navbar-nav .nav-link[href*="voyages"],
+    .navbar-collapse .navbar-nav .nav-link[href*="favoris"],
+    .navbar-collapse .navbar-nav .nav-link[href*="discussions"],
+    .navbar-collapse .navbar-nav .nav-link[href*="connexion"],
+    .navbar-collapse .navbar-nav .nav-link[href*="inscription"],
+    .navbar-collapse .navbar-nav .nav-link[href*="deconnexion"] {
+        display: none !important;
+    }
+    
+    /* Cacher les menus utilisateur dans le menu sticky */
+    .sticky-top.navbar-light .navbar-nav .nav-link[href*="dashboard"],
+    .sticky-top.navbar-light .navbar-nav .nav-link[href*="profil"],
+    .sticky-top.navbar-light .navbar-nav .nav-link[href*="voyages"],
+    .sticky-top.navbar-light .navbar-nav .nav-link[href*="favoris"],
+    .sticky-top.navbar-light .navbar-nav .nav-link[href*="discussions"],
+    .sticky-top.navbar-light .navbar-nav .nav-link[href*="connexion"],
+    .sticky-top.navbar-light .navbar-nav .nav-link[href*="inscription"],
+    .sticky-top.navbar-light .navbar-nav .nav-link[href*="deconnexion"],
+    .sticky-top.navbar-light .navbar-nav .nav-item.dropdown:not(.collections-dropdown):not(.destinations-dropdown) {
+        display: none !important;
+        visibility: hidden !important;
+        opacity: 0 !important;
+        height: 0 !important;
+        width: 0 !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        overflow: hidden !important;
+    }
+}
+
+.sticky-top.navbar-light {
+    display: flex;
+    align-items: center;
+}
+
+.sticky-top.navbar-light .navbar-brand {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.sticky-top.navbar-light .navbar-nav {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.sticky-top.navbar-light .navbar-nav .nav-item {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.sticky-top.navbar-light .navbar-nav .nav-link {
+    padding: 20px 15px;
+    color: var(--bs-dark) !important;
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.sticky-top.navbar-light .navbar-nav .nav-link span.dropdown-toggle {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.sticky-top.navbar-light .nav-item.dropdown {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.sticky-top.navbar-light .navbar-collapse {
+    display: flex !important;
+    align-items: center !important;
+}
+
+.sticky-top.navbar-light .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar-light .navbar-nav .nav-link span:hover {
+    color: var(--bs-dark) !important;
+    background-color: transparent !important;
+    border-radius: 0;
+    margin: 0;
+    padding: 35px 15px;
+}
+
+.navbar-light .navbar-nav .nav-link.active,
+.navbar-light .navbar-nav .nav-link span.active {
+    color: var(--bs-dark) !important;
+    background-color: transparent !important;
+    border-radius: 0;
+    margin: 0;
+    padding: 35px 15px;
+}
+
+.navbar-light .navbar-brand h1 {
+    color: var(--bs-primary);
+}
+
+.sticky-top.navbar-light .navbar-brand h1 {
+    color: var(--bs-primary);
+}
+
+.navbar-light .navbar-brand img {
+    max-height: 48px;
+    transition: .5s;
+}
+
+.sticky-top.navbar-light .navbar-brand img {
+    max-height: 36px;
+    display: block;
+    margin: 0 auto;
+}
+
+.navbar .dropdown-toggle::after {
+    border: none;
+    content: "\f107";
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    vertical-align: middle;
+    margin-left: 8px;
+}
+
+@media (min-width: 1200px) {
+    .navbar .nav-item .dropdown-menu:not(.mega-menu) {
+        display: block;
+        visibility: hidden;
+        top: 100%;
+        transform: rotateX(-75deg);
+        transform-origin: 0% 0%;
+        border: 0;
+        border-radius: 10px;
+        opacity: 0;
+    }
+}
+
+.dropdown .dropdown-menu a:hover {
+    background: transparent;
+    color: inherit;
+}
+
+.navbar .nav-item:hover .dropdown-menu:not(.mega-menu) {
+    transform: rotateX(0deg);
+    visibility: visible;
+    background: var(--bs-light);
+    opacity: 1;
+}
+
+@media (max-width: 991.98px) {
+    /* Désactiver les transitions sur les menus en responsive */
+    .navbar-light .navbar-nav .nav-link,
+    .navbar-light .navbar-nav .nav-link span,
+    .mega-menu *,
+    .dropdown-menu *,
+    #userMenuCollapse .nav-link {
+        transition: none !important;
+    }
+    
+    .mega-menu .collection-details,
+    .mega-menu .countries-list {
+        animation: none !important;
+    }
+    
+    .sticky-top.navbar-light {
+        position: relative;
+        background: var(--bs-white);
+    }
+
+    .navbar-light .navbar-brand h1 {
+        color: var(--bs-primary);
+    }
+
+    .navbar.navbar-expand-lg .navbar-toggler {
+        padding: 10px 20px;
+        border: none !important;
+        color: var(--bs-primary);
+    }
+    
+    .navbar.navbar-expand-lg .navbar-toggler:hover,
+    .navbar.navbar-expand-lg .navbar-toggler:focus,
+    .navbar.navbar-expand-lg .navbar-toggler:active {
+        border: none !important;
+        outline: none !important;
+        box-shadow: none !important;
+    }
+
+    .navbar-light .navbar-collapse {
+        margin-top: 15px;
+        border-top: 1px solid #DDDDDD;
+    }
+    
+    /* User Menu Collapse - même style que navbar collapse (visible uniquement sur mobile/tablette) */
+    #userMenuCollapse {
+        margin-top: 15px;
+        border-top: 1px solid #DDDDDD;
+    }
+    
+    #userMenuCollapse .nav-link {
+        padding: 10px 15px;
+        margin: 0;
+        color: var(--bs-dark) !important;
+    }
+    
+    #userMenuCollapse .nav-link:hover,
+    #userMenuCollapse .nav-link:active,
+    #userMenuCollapse .nav-link.active {
+        color: var(--bs-dark) !important;
+        background-color: transparent !important;
+        border-radius: 0;
+        margin: 0;
+    }
+}
+
+/* Forcer le masquage du menu utilisateur sur desktop (md et plus = 768px+) - Règle globale */
+@media (min-width: 768px) {
+    #userMenuCollapse,
+    #userMenuCollapse.show,
+    #userMenuCollapse.collapsing,
+    #userMenuCollapse.collapse.show,
+    .navbar-collapse#userMenuCollapse,
+    .navbar-collapse#userMenuCollapse.show,
+    .collapse#userMenuCollapse,
+    .collapse#userMenuCollapse.show {
+        display: none !important;
+        visibility: hidden !important;
+        opacity: 0 !important;
+        height: 0 !important;
+        overflow: hidden !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        max-height: 0 !important;
+    }
+    
+    #userMenuCollapse .navbar-nav,
+    #userMenuCollapse .navbar-nav.show {
+        display: none !important;
+        visibility: hidden !important;
+    }
+    
+    .btn.btn-link.text-dark.p-2.me-3[data-bs-target="#userMenuCollapse"],
+    button[data-bs-target="#userMenuCollapse"],
+    button.btn-link[data-bs-target="#userMenuCollapse"],
+    .d-flex button[data-bs-target="#userMenuCollapse"] {
+        display: none !important;
+        visibility: hidden !important;
+        opacity: 0 !important;
+        width: 0 !important;
+        height: 0 !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+    
+    .navbar-light .navbar-nav .nav-link,
+    .sticky-top.navbar-light .navbar-nav .nav-link {
+        padding: 10px 15px;
+        margin: 0;
+        color: var(--bs-dark) !important;
+    }
+
+    .navbar-light .navbar-nav .nav-link:hover,
+    .navbar-light .navbar-nav .nav-link:active,
+    .navbar-light .navbar-nav .nav-link.active,
+    .navbar-light .navbar-nav .nav-link span:hover,
+    .navbar-light .navbar-nav .nav-link span:active,
+    .navbar-light .navbar-nav .nav-link span.active {
+        color: var(--bs-dark) !important;
+        background-color: transparent !important;
+        border-radius: 0;
+        margin: 0;
+    }
+    
+    /* Retirer les effets hover sur les dropdowns en responsive */
+    .dropdown .dropdown-menu a:hover,
+    .dropdown .dropdown-menu a:active,
+    .dropdown .dropdown-menu a.active {
+        background: transparent !important;
+        color: inherit !important;
+    }
+
+    .navbar-light .navbar-brand img {
+        max-height: 20px;
+        max-width: 96px;
+    }
+    
+    .navbar-brand {
+        max-width: 40% !important;
+        overflow: hidden;
+    }
+}
+
+/* Header responsive - 100% largeur sur mobile */
+@media (max-width: 991.98px) {
+    body {
+        overflow-x: hidden !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+    
+    html {
+        overflow-x: hidden !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+    
+    .navbar {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding-left: 8px !important;
+        padding-right: 8px !important;
+        overflow-x: hidden !important;
+    }
+    
+    .container-fluid.position-relative.p-0 {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+        overflow-x: hidden !important;
+    }
+    
+    .navbar.navbar-expand-lg {
+        padding-left: 8px !important;
+        padding-right: 8px !important;
+        overflow-x: hidden !important;
+    }
+    
+    .navbar-brand {
+        padding: 0 !important;
+        margin-right: 8px !important;
+        flex-shrink: 0;
+    }
+    
+    .navbar-brand img {
+        max-width: 100% !important;
+        height: auto !important;
+    }
+    
+    .d-flex.align-items-center {
+        flex-shrink: 0;
+        margin-left: auto;
+        position: relative;
+        z-index: 10001 !important;
+    }
+    
+    .dropdown.me-3 {
+        margin-right: 4px !important;
+    }
+    
+    .navbar-toggler {
+        padding: 6px 12px !important;
+        margin-left: 4px !important;
+        border: none !important;
+    }
+    
+    .navbar-toggler:hover,
+    .navbar-toggler:focus,
+    .navbar-toggler:active,
+    .navbar-toggler:focus-visible {
+        border: none !important;
+        outline: none !important;
+        box-shadow: none !important;
+    }
+}
+
+@media (min-width: 992px) {
+    .navbar-light {
+        position: relative !important;
+        width: 100%;
+        top: 0;
+        left: 0;
+        background: #fff !important;
+        border-bottom: 1px solid rgba(0, 0, 0, .1);
+        z-index: 10000 !important;
+    }
+    
+    .navbar-light .navbar-nav .nav-link {
+        color: var(--bs-dark) !important;
+        margin: 0;
+    }
+    
+    .navbar-light .navbar-nav .nav-link:hover,
+    .navbar-light .navbar-nav .nav-link:active,
+    .navbar-light .navbar-nav .nav-link.active {
+        color: var(--bs-dark) !important;
+        background-color: transparent !important;
+        border-radius: 0;
+        margin: 0;
+    }
+    
+    /* Retirer tous les effets hover sur les mega menus en responsive */
+    .mega-menu .continent-item:hover,
+    .mega-menu .collection-item:hover {
+        background-color: transparent !important;
+    }
+    
+    .mega-menu .continent-item:hover a,
+    .mega-menu .collection-item:hover a {
+        color: inherit !important;
+    }
+    
+    .mega-menu .list-unstyled li a:hover {
+        color: inherit !important;
+        background-color: transparent !important;
+        padding-left: 10px;
+        padding-right: 10px;
+        transform: none;
+    }
+    
+    .sticky-top.navbar-light {
+        position: fixed !important;
+        background: #fff !important;
+        display: flex !important;
+        align-items: center !important;
+        min-height: 70px;
+    }
+    
+    .sticky-top.navbar-light .navbar-brand {
+        display: flex !important;
+        align-items: center !important;
+        height: 100%;
+    }
+    
+    .sticky-top.navbar-light .navbar-nav {
+        display: flex !important;
+        align-items: center !important;
+        height: 100%;
+    }
+    
+    .sticky-top.navbar-light .navbar-nav .nav-item {
+        display: flex !important;
+        align-items: center !important;
+        height: 100%;
+    }
+    
+    .sticky-top.navbar-light .navbar-nav .nav-link {
+        display: flex !important;
+        align-items: center !important;
+        height: 100%;
+    }
+    
+    /* Cacher les liens mobiles dans le menu sticky sur desktop */
+    @media (min-width: 992px) {
+        .sticky-top.navbar-light .mobile-menu-link,
+        .sticky-top.navbar-light .nav-link.d-lg-none,
+        .sticky-top.navbar-light .navbar-nav .mobile-menu-link,
+        .sticky-top.navbar-light .navbar-nav .nav-link.d-lg-none {
+            display: none !important;
+            visibility: hidden !important;
+            opacity: 0 !important;
+            height: 0 !important;
+            width: 0 !important;
+            padding: 0 !important;
+            margin: 0 !important;
+            overflow: hidden !important;
+        }
+        
+        /* Cacher le menu collapse utilisateur dans le menu sticky */
+        .sticky-top.navbar-light #userMenuCollapse,
+        .sticky-top.navbar-light .navbar-nav .nav-link[href*="dashboard"],
+        .sticky-top.navbar-light .navbar-nav .nav-link[href*="profil"],
+        .sticky-top.navbar-light .navbar-nav .nav-link[href*="voyages"],
+        .sticky-top.navbar-light .navbar-nav .nav-link[href*="favoris"],
+        .sticky-top.navbar-light .navbar-nav .nav-link[href*="discussions"],
+        .sticky-top.navbar-light .navbar-nav .nav-link[href*="connexion"],
+        .sticky-top.navbar-light .navbar-nav .nav-link[href*="inscription"],
+        .sticky-top.navbar-light .navbar-nav .nav-link[href*="deconnexion"] {
+            display: none !important;
+            visibility: hidden !important;
+            opacity: 0 !important;
+            height: 0 !important;
+            overflow: hidden !important;
+        }
+        
+        /* Cacher l'icône utilisateur dans le menu sticky */
+        .sticky-top.navbar-light .btn[data-bs-target="#userMenuCollapse"],
+        .sticky-top.navbar-light .btn-link[data-bs-target="#userMenuCollapse"],
+        .sticky-top.navbar-light button[data-bs-target="#userMenuCollapse"],
+        .sticky-top.navbar-light .fa-user.fa-lg {
+            display: none !important;
+            visibility: hidden !important;
+            opacity: 0 !important;
+            height: 0 !important;
+            width: 0 !important;
+            padding: 0 !important;
+            margin: 0 !important;
+            overflow: hidden !important;
+        }
+        
+        /* S'assurer que les menus déroulants desktop sont visibles dans le menu sticky */
+        .sticky-top.navbar-light .collections-dropdown.d-none.d-lg-block,
+        .sticky-top.navbar-light .destinations-dropdown.d-none.d-lg-block {
+            display: flex !important;
+            visibility: visible !important;
+            opacity: 1 !important;
+        }
+    }
+    
+    .sticky-top.navbar-light .btn {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+    }
+
+    .navbar-light .navbar-nav .nav-link::before {
+        display: none;
+    }
+
+    .navbar-light .navbar-nav .nav-link:hover::before {
+        display: none;
+    }
+    
+    .navbar-light .navbar-nav .nav-link.active::before {
+        display: none;
+    }
+
+    .navbar-light .navbar-nav .nav-link.nav-contact::before {
+        display: none;
+    }
+}
+
+/*** Carousel Hero Header Start ***/
+.carousel-header .carousel-control-prev,
+.carousel-header .carousel-control-next {
+    background: transparent;
+}
+
+.carousel-header .carousel-control-prev .carousel-control-prev-icon {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    padding: 25px 30px;
+    border-top-left-radius: 0;
+    border-top-right-radius: 50px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 50px;
+    background-size: 60% 60%;
+}
+
+.carousel-header .carousel-control-next .carousel-control-next-icon {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    padding: 25px 30px;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 0;
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 0;
+    background-size: 60% 60%;
+
+}
+
+.carousel-header .carousel .carousel-indicators li,
+.carousel-header .carousel .carousel-indicators li,
+.carousel-header .carousel .carousel-indicators li {
+    opacity: 0;
+}
+
+.carousel-header .carousel-inner .carousel-item {
+    position: relative;
+    min-height: 150vh 
+}
+
+.carousel-header .carousel-inner .carousel-item img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.carousel-header .carousel-inner .carousel-item .carousel-caption  {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    padding-top: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(rgba(0, 0, 0, .5), rgba(0, 0, 0, 0.5));
+    background-size: cover;
+}
+
+@media (max-width: 768px) {
+    .carousel-header .carousel-inner .carousel-item img,
+    .carousel-header .carousel-inner .carousel-item .carousel-caption {
+        height: 700px;
+        margin-top: -100px;
+    }
+
+    .carousel-header {
+        height: 700px !important;
+    }
+
+    .carousel-header .carousel-control-prev .carousel-control-prev-icon,
+    .carousel-header .carousel-control-next .carousel-control-next-icon {
+        opacity: 0;
+    }
+    
+    .search-bar {
+        margin-top: -100px;
+        transition: 0.5s;
+    }
+}
+/*** Carousel Hero Header End ***/
+
+
+/*** Single Page Hero Header Start ***/
+.bg-breadcrumb {
+    background: linear-gradient(rgba(125, 97, 209, 0.5), rgba(125, 97, 209, 0.5)), url(../img/breadcrumb-bg.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    padding: 150px 0 50px 0;
+}
+
+.bg-breadcrumb .breadcrumb-item a {
+    color: var(--bs-secondary) !important;
+}
+/*** Single Page Hero Header End ***/
+
+
+/*** About Start ***/
+.about .container .section-about-title {
+    position: relative;
+    display: inline-block;
+    text-transform: uppercase;
+    color: var(--bs-primary);
+}
+
+.about .container .section-about-title::before {
+    content: "";
+    width: 50px;
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    margin-right: -50px;
+    border: 1px solid var(--bs-primary) !important;
+}
+/*** About End ***/
+
+
+/*** Services Start ***/
+.service .service-content-inner {
+    transition: 0.5s;
+}
+.service .service-content-inner:hover {
+    position: relative;
+    background: var(--bs-primary) !important;
+}
+
+.service .service-content-inner .service-content h5,
+.service .service-content-inner .service-content p,
+.service .service-content-inner .service-icon i {
+    transition: 0.5s;
+}
+
+.service .service-content-inner:hover .service-content h5,
+.service .service-content-inner:hover .service-content p,
+.service .service-content-inner:hover .service-icon i {
+    color: var(--bs-white) !important;
+}
+/*** Service End ***/
+
+
+/*** Blog Start ***/
+.blog .blog-item .blog-img {
+    position: relative;
+}
+
+.blog .blog-item .blog-img .blog-info {
+    position: absolute;
+    width: 100%;
+    left: 0;
+    bottom: 0;
+    display: flex;
+    background: rgba(255, 255, 255, .2);
+    color: var(--bs-white);
+}
+
+.blog .blog-item .blog-img .blog-img-inner {
+    position: relative;
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+}
+
+.blog .blog-item .blog-img .blog-img-inner .blog-icon {
+    position: absolute;
+    width: 100%;
+    height: 0;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.5s;
+}
+
+.blog .blog-item .blog-img .blog-img-inner .blog-icon a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: 0.5s;
+}
+
+.blog .blog-item .blog-img:hover .blog-img-inner .blog-icon a {
+    opacity: 1;
+}
+
+.blog .blog-item .blog-img:hover .blog-img-inner .blog-icon {
+    height: 100%;
+    background: rgba(125, 97, 209, .6);
+    opacity: 1;
+}
+
+.blog .blog-item .blog-img .blog-img-inner {
+    overflow: hidden;
+}
+
+.blog .blog-item .blog-img .blog-img-inner img {
+    transition: 0.5s;
+}
+
+.blog .blog-item .blog-img:hover .blog-img-inner img {
+    transform: scale(1.2);
+}
+/*** Blog End ***/
+
+/*** Contact Start ***/
+.contact .container form .btn.btn-primary {
+    box-shadow: inset 0 0 0 0 var(--bs-primary);
+    background-color: #7D61D1 !important;
+    border-color: #7D61D1 !important;
+    color: #ffffff !important;
+}
+
+.contact .container form .btn.btn-primary:hover {
+    box-shadow: inset 1000px 0 0 0 var(--bs-light) !important;
+    color: var(--bs-primary) !important;
+    background-color: #6a4fb8 !important;
+    border-color: #6a4fb8 !important;
+}
+/*** Contact End ***/
+
+/*** Subscribe Start ***/
+.subscribe {
+    background: linear-gradient(rgba(125, 97, 209, .6), rgba(125, 97, 209, .6)), url(../img/subscribe-img.jpg);
+    background-attachment: fixed;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.subscribe .subscribe-title {
+    position: relative;
+    display: inline-block;
+    text-transform: uppercase;
+    color: var(--bs-white);
+}
+
+.subscribe .subscribe-title::before {
+    content: "";
+    width: 50px;
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    margin-right: -50px;
+    border: 1px solid var(--bs-white) !important;
+}
+
+.subscribe .subscribe-title::after {
+    content: "";
+    width: 50px;
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    margin-left: -50px;
+    border: 1px solid var(--bs-white) !important;
+}
+/*** Subscribe End ***/
+
+/*** Footer Start ***/
+.footer {
+    background: var(--bs-dark);
+}
+.footer .footer-item a {
+    line-height: 30px;
+    color: var(--bs-white);
+    transition: 0.5s;
+}
+
+.footer .footer-item a:hover {
+    letter-spacing: 2px;
+    color: var(--bs-primary);
+}
+
+/*** Testimonials Carousel Start ***/
+#testimonialsCarousel .carousel-control-prev,
+#testimonialsCarousel .carousel-control-next {
+    width: 50px;
+    height: 50px;
+    background: var(--bs-primary);
+    border-radius: 50%;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0.8;
+}
+
+#testimonialsCarousel .carousel-control-prev:hover,
+#testimonialsCarousel .carousel-control-next:hover {
+    opacity: 1;
+}
+
+#testimonialsCarousel .carousel-control-prev {
+    left: -25px;
+}
+
+#testimonialsCarousel .carousel-control-next {
+    right: -25px;
+}
+
+#testimonialsCarousel .carousel-item {
+    padding: 20px 0;
+}
+
+@media (max-width: 768px) {
+    #testimonialsCarousel .carousel-control-prev,
+    #testimonialsCarousel .carousel-control-next {
+        display: none;
+    }
+}
+/*** Testimonials Carousel End ***/
+
+/*** Footer End ***/
+
+/*** Trip Cards Start ***/
+/* Styles pour les cartes de voyages professionnelles */
+.trip-card {
+    transition: all 0.3s ease;
+    border: 1px solid rgba(125, 97, 209, 0.1);
+}
+
+.trip-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 1rem 3rem rgba(125, 97, 209, 0.25) !important;
+}
+
+.trip-image {
+    height: 280px;
+    overflow: hidden;
+    background: linear-gradient(135deg, #7D61D1 0%, #9B7FE8 100%);
+}
+
+.trip-img {
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.trip-card:hover .trip-img {
+    transform: scale(1.1);
+}
+
+.trip-overlay {
+    background: rgba(125, 97, 209, 0.85);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.trip-card:hover .trip-overlay {
+    opacity: 1;
+}
+
+.trip-title {
+    transition: color 0.3s ease;
+}
+
+.trip-card:hover .trip-title {
+    color: #7D61D1 !important;
+}
+
+/* Styles pour les sections avec dégradé */
+.bg-gradient-primary {
+    background: linear-gradient(135deg, #7D61D1 0%, #9B7FE8 100%);
+}
+
+/* Amélioration des badges */
+.badge {
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+/* Responsive pour les cartes de voyages */
+@media (max-width: 768px) {
+    .trip-image {
+        height: 220px;
+    }
+    
+    .trip-content {
+        padding: 1.5rem !important;
+    }
+}
+/*** Trip Cards End ***/
+
+/*** copyright Start ***/
+.copyright {
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    background: var(--bs-dark) !important;
+}
+/*** copyright end ***/
+
+/*** Search Modal Start ***/
+.modal {
+    z-index: 99999 !important;
+}
+
+.modal-backdrop {
+    z-index: 99998 !important;
+}
+
+#searchModal {
+    z-index: 99999 !important;
+}
+
+#searchModal .modal-dialog {
+    max-width: 700px;
+    z-index: 99999 !important;
+    position: relative;
+}
+
+#searchModal .modal-content {
+    padding: 0;
+    z-index: 99999 !important;
+    position: relative;
+}
+
+#searchModal .modal-header {
+    padding: 2rem 2rem 1rem 2rem;
+    background: linear-gradient(135deg, rgba(125, 97, 209, 0.05) 0%, rgba(125, 97, 209, 0.02) 100%);
+    border-radius: 1rem 1rem 0 0;
+}
+
+#searchModal .modal-title {
+    font-size: 1.75rem;
+    font-weight: 600;
+}
+
+#searchModal .modal-body {
+    padding: 1.5rem 2rem 2rem 2rem;
+}
+
+#searchModal .form-label {
+    font-size: 1rem;
+    margin-bottom: 0.75rem;
+    display: flex;
+    align-items: center;
+}
+
+#searchModal .form-control,
+#searchModal .form-select {
+    border: 2px solid #e0e0e0;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+}
+
+#searchModal .form-control:focus,
+#searchModal .form-select:focus {
+    border-color: var(--bs-primary);
+    box-shadow: 0 0 0 0.2rem rgba(125, 97, 209, 0.25);
+}
+
+#searchModal .btn-close {
+    background-size: 1.2rem;
+    opacity: 0.6;
+}
+
+#searchModal .btn-close:hover {
+    opacity: 1;
+}
+
+#searchModal .btn-primary {
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 0.875rem 2rem;
+    box-shadow: 0 4px 15px rgba(125, 97, 209, 0.3);
+    background-color: #7D61D1 !important;
+    border-color: #7D61D1 !important;
+    color: #ffffff !important;
+}
+
+#searchModal .btn-primary:hover {
+    box-shadow: 0 6px 20px rgba(125, 97, 209, 0.4);
+    transform: translateY(-2px);
+    background-color: #6a4fb8 !important;
+    border-color: #6a4fb8 !important;
+    color: #ffffff !important;
+}
+
+/* Rythme Cards */
+.rythme-card {
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: #fff;
+}
+
+.rythme-card:hover {
+    background: rgba(125, 97, 209, 0.05);
+    border-color: var(--bs-primary) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(125, 97, 209, 0.15);
+}
+
+.rythme-card .form-check-input:checked ~ .form-check-label,
+.rythme-card:has(.form-check-input:checked) {
+    background: rgba(125, 97, 209, 0.1);
+    border-color: var(--bs-primary) !important;
+    border-width: 2px !important;
+}
+
+.rythme-card .form-check-input {
+    margin-top: 0.5rem;
+    cursor: pointer;
+}
+
+.rythme-card .form-check-label {
+    cursor: pointer;
+    padding-left: 0.5rem;
+}
+
+.rythme-card strong {
+    color: var(--bs-dark);
+    font-size: 1.1rem;
+}
+
+.rythme-card small {
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+@media (max-width: 768px) {
+    #searchModal .modal-dialog {
+        margin: 1rem;
+        max-width: calc(100% - 2rem);
+    }
+    
+    #searchModal .modal-header,
+    #searchModal .modal-body {
+        padding: 1.5rem;
+    }
+    
+    #searchModal .modal-title {
+        font-size: 1.5rem;
+    }
+    
+    .rythme-card {
+        padding: 1rem !important;
+    }
+}
+/*** Search Modal End ***/
+
+/*** Country Autocomplete Suggestions Start ***/
+.country-suggestions {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    border: 1px solid #dee2e6;
+    border-radius: 0.5rem;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+    z-index: 1050;
+    max-height: 300px;
+    overflow-y: auto;
+    display: none;
+    margin-top: 0.25rem;
+}
+
+.country-suggestions.show {
+    display: block;
+}
+
+.country-suggestions ul {
+    margin: 0;
+    padding: 0.5rem 0;
+}
+
+.country-suggestions .suggestion-item {
+    padding: 0.75rem 1.25rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    border-bottom: 1px solid #f0f0f0;
+    color: #333;
+    font-size: 0.95rem;
+}
+
+.country-suggestions .suggestion-item:last-child {
+    border-bottom: none;
+}
+
+.country-suggestions .suggestion-item:hover,
+.country-suggestions .suggestion-item.active {
+    background-color: #f8f9fa;
+    color: var(--bs-primary);
+}
+
+.country-suggestions .suggestion-item i {
+    width: 20px;
+    text-align: center;
+}
+
+/* Style pour le scrollbar dans les suggestions */
+.country-suggestions::-webkit-scrollbar {
+    width: 6px;
+}
+
+.country-suggestions::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 0.5rem;
+}
+
+.country-suggestions::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 0.5rem;
+}
+
+.country-suggestions::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .country-suggestions {
+        max-height: 250px;
+    }
+    
+    .country-suggestions .suggestion-item {
+        padding: 0.625rem 1rem;
+        font-size: 0.9rem;
+    }
+}
+/*** Country Autocomplete Suggestions End ***/
+
+/*** Trip Gallery Styles Start ***/
+.trip-gallery {
+    margin-top: 2rem;
+}
+
+.trip-gallery .gallery-item {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+}
+
+.trip-gallery .gallery-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.trip-gallery .gallery-item img {
+    transition: transform 0.5s ease;
+}
+
+.trip-gallery .gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+.trip-gallery .badge {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.trip-gallery .gallery-item:hover .badge {
+    opacity: 1;
+}
+
+/* Modal Gallery */
+#galleryModal .carousel-item img {
+    max-height: 80vh;
+    object-fit: contain;
+    background: #000;
+}
+
+#galleryModal .carousel-control-prev,
+#galleryModal .carousel-control-next {
+    width: 5%;
+    opacity: 0.8;
+}
+
+#galleryModal .carousel-control-prev:hover,
+#galleryModal .carousel-control-next:hover {
+    opacity: 1;
+}
+
+#galleryModal .carousel-caption {
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    max-width: 80%;
+}
+
+/* Responsive Gallery */
+@media (max-width: 768px) {
+    .trip-gallery .row {
+        --bs-gutter-y: 1rem;
+    }
+    
+    #galleryModal .modal-dialog {
+        margin: 0.5rem;
+    }
+    
+    #galleryModal .carousel-item img {
+        max-height: 70vh;
+    }
+}
+/*** Trip Gallery Styles End ***/
+
+/*** Trip Detail Page Styles Start ***/
+.trip-gallery-desktop .gallery-main-image,
+.trip-gallery-desktop .gallery-small-image {
+    transition: transform 0.3s ease;
+}
+
+.trip-gallery-desktop .gallery-main-image:hover,
+.trip-gallery-desktop .gallery-small-image:hover {
+    transform: scale(1.02);
+}
+
+.trip-info-cards .info-card {
+    transition: all 0.3s ease;
+    background: #f8f9fa;
+}
+
+.trip-info-cards .info-card:hover {
+    background: #e9ecef;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.trip-description {
+    line-height: 1.8;
+    color: #495057;
+    font-size: 1rem;
+}
+
+.trip-description p {
+    margin-bottom: 1rem;
+}
+
+.trip-description h1,
+.trip-description h2,
+.trip-description h3,
+.trip-description h4,
+.trip-description h5,
+.trip-description h6 {
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
+    color: #212529;
+}
+
+.trip-description h1 { font-size: 2rem; }
+.trip-description h2 { font-size: 1.75rem; }
+.trip-description h3 { font-size: 1.5rem; }
+.trip-description h4 { font-size: 1.25rem; }
+.trip-description h5 { font-size: 1.1rem; }
+.trip-description h6 { font-size: 1rem; }
+
+.trip-description ul,
+.trip-description ol {
+    margin-bottom: 1rem;
+    padding-left: 2rem;
+}
+
+.trip-description li {
+    margin-bottom: 0.5rem;
+}
+
+.trip-description strong,
+.trip-description b {
+    font-weight: 600;
+}
+
+.trip-description em,
+.trip-description i {
+    font-style: italic;
+}
+
+.trip-description u {
+    text-decoration: underline;
+}
+
+.trip-description a {
+    color: #7D61D1;
+    text-decoration: none;
+}
+
+.trip-description a:hover {
+    text-decoration: underline;
+}
+
+.trip-description img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin: 1rem 0;
+}
+
+.trip-description blockquote {
+    border-left: 4px solid #7D61D1;
+    padding-left: 1rem;
+    margin: 1rem 0;
+    font-style: italic;
+    color: #6c757d;
+}
+
+/* Responsive adjustments */
+@media (max-width: 991.98px) {
+    .trip-gallery-mobile {
+        margin-bottom: 2rem;
+    }
+    
+    .trip-info-cards .info-card {
+        margin-bottom: 1rem;
+    }
+}
+/*** Trip Detail Page Styles End ***/

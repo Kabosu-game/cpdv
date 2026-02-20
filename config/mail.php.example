@@ -1,0 +1,29 @@
+<?php
+/**
+ * Exemple de configuration email. Copiez en config/mail.php et renseignez les valeurs.
+ * En production : définir MAIL_PASSWORD dans les variables d'environnement.
+ */
+if (!defined('MAIL_HOST')) {
+    define('MAIL_HOST', 'smtp.hostinger.com');
+}
+if (!defined('MAIL_PORT')) {
+    define('MAIL_PORT', 587);
+}
+if (!defined('MAIL_ENCRYPTION')) {
+    define('MAIL_ENCRYPTION', 'tls');
+}
+if (!defined('MAIL_USERNAME')) {
+    define('MAIL_USERNAME', 'votre@email.com');
+}
+if (!defined('MAIL_PASSWORD')) {
+    define('MAIL_PASSWORD', getenv('MAIL_PASSWORD') ?: '');
+}
+if (!defined('MAIL_FROM_EMAIL')) {
+    define('MAIL_FROM_EMAIL', 'votre@email.com');
+}
+if (!defined('MAIL_FROM_NAME')) {
+    define('MAIL_FROM_NAME', 'Copines de Voyage');
+}
+if (!defined('MAIL_ADMIN_EMAIL')) {
+    define('MAIL_ADMIN_EMAIL', 'votre@email.com');
+}

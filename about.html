@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+    <head>
+        <meta charset="utf-8">
+        <title>À propos - Copines de Voyage</title>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="à propos, histoire, mission, équipe, agence de voyage féminine" name="keywords">
+        <meta content="Découvrez l'histoire et la mission de Copines de Voyage, l'agence de voyages spécialisée dans les voyages entre femmes." name="description">
+
+        <!-- Google Web Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600&family=Roboto&display=swap" rel="stylesheet"> 
+
+        <!-- Icon Font Stylesheet -->
+        <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"/>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+        <!-- Customized Bootstrap Stylesheet -->
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+
+        <!-- Template Stylesheet -->
+        <link href="css/style.css" rel="stylesheet">
+    </head>
+
+    <body>
+
+        <!-- Spinner Start -->
+        <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+            <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+                <span class="sr-only">Loading...</span>
+            </div>
+        </div>
+        <!-- Spinner End -->
+
+        <!-- Topbar Start -->
+        <div class="container-fluid bg-primary px-5 d-none d-lg-block">
+            <div class="row gx-0">
+                <div class="col-lg-8 text-center text-lg-start mb-2 mb-lg-0">
+                    <div class="d-inline-flex align-items-center" style="height: 45px;">
+                        <a class="btn btn-sm btn-outline-light btn-sm-square rounded-circle me-2" href=""><i class="fab fa-twitter fw-normal"></i></a>
+                        <a class="btn btn-sm btn-outline-light btn-sm-square rounded-circle me-2" href=""><i class="fab fa-facebook-f fw-normal"></i></a>
+                        <a class="btn btn-sm btn-outline-light btn-sm-square rounded-circle me-2" href=""><i class="fab fa-linkedin-in fw-normal"></i></a>
+                        <a class="btn btn-sm btn-outline-light btn-sm-square rounded-circle me-2" href=""><i class="fab fa-instagram fw-normal"></i></a>
+                        <a class="btn btn-sm btn-outline-light btn-sm-square rounded-circle" href=""><i class="fab fa-youtube fw-normal"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 text-center text-lg-end">
+                    <div class="d-inline-flex align-items-center" style="height: 45px;">
+                        <a href="#"><small class="me-3 text-light"><i class="fa fa-user me-2"></i>S'inscrire</small></a>
+                        <a href="#"><small class="me-3 text-light"><i class="fa fa-sign-in-alt me-2"></i>Connexion</small></a>
+                        <div class="dropdown">
+                            <a href="#" class="dropdown-toggle text-light" data-bs-toggle="dropdown"><small><i class="fa fa-home me-2"></i> Mon espace</small></a>
+                            <div class="dropdown-menu rounded">
+                                <a href="#" class="dropdown-item"><i class="fas fa-user-alt me-2"></i> Mon profil</a>
+                                <a href="#" class="dropdown-item"><i class="fas fa-suitcase me-2"></i> Mes voyages</a>
+                                <a href="#" class="dropdown-item"><i class="fas fa-heart me-2"></i> Mes favoris</a>
+                                <a href="#" class="dropdown-item"><i class="fas fa-bell me-2"></i> Notifications</a>
+                                <a href="#" class="dropdown-item"><i class="fas fa-power-off me-2"></i> Déconnexion</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Topbar End -->
+
+        <!-- Navbar Start -->
+        <div class="container-fluid position-relative p-0">
+            <nav class="navbar navbar-expand-lg navbar-light px-4 px-lg-5 py-3 py-lg-0">
+                <a href="index.html" class="navbar-brand p-0">
+                    <h1 class="m-0"><i class="fa fa-map-marker-alt me-3"></i>Copines de Voyage</h1>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                    <span class="fa fa-bars"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <div class="navbar-nav ms-auto py-0">
+                        <a href="index.html" class="nav-item nav-link">Accueil</a>
+                        <a href="about.html" class="nav-item nav-link active">À propos</a>
+                        <a href="services.html" class="nav-item nav-link">Destinations</a>
+                        <a href="contact.html" class="nav-item nav-link">Contact</a>
+                    </div>
+                    <a href="services.html" class="btn btn-primary rounded-pill py-2 px-4 ms-lg-4">Découvrir nos voyages</a>
+                </div>
+            </nav>
+        </div>
+        <!-- Navbar End -->
+
+        <!-- Header Start -->
+        <div class="container-fluid bg-breadcrumb">
+            <div class="container text-center py-5" style="max-width: 900px;">
+                <h3 class="text-white display-3 mb-4">À propos de nous</h3>
+                <ol class="breadcrumb justify-content-center mb-0">
+                    <li class="breadcrumb-item"><a href="index.html">Accueil</a></li>
+                    <li class="breadcrumb-item active text-white">À propos</li>
+                </ol>    
+            </div>
+        </div>
+        <!-- Header End -->
+
+        <!-- About Start -->
+        <div class="container-fluid about py-5">
+            <div class="container py-5">
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-5">
+                        <div class="h-100" style="border: 50px solid; border-color: transparent #7D61D1 transparent #7D61D1;">
+                            <img src="img/about-img.jpg" class="img-fluid w-100 h-100" alt="Copines de Voyage">
+                        </div>
+                    </div>
+                    <div class="col-lg-7" style="background: linear-gradient(rgba(255, 255, 255, .8), rgba(255, 255, 255, .8)), url(img/about-img-1.png);">
+                        <h5 class="section-about-title pe-3">Notre histoire</h5>
+                        <h1 class="mb-4">Bienvenue chez <span class="text-primary">Copines de Voyage</span></h1>
+                        <p class="mb-4">Copines de Voyage est née d'une simple constatation : de nombreuses femmes rêvent de voyager seules, d'explorer le monde et de vivre des aventures inoubliables, mais hésitent à partir seule par peur ou par manque de compagnons de voyage.</p>
+                        <p class="mb-4">Notre mission est de permettre à toutes les femmes de réaliser leurs rêves de voyage en leur offrant la possibilité de partir seule tout en rejoignant un groupe de femmes partageant les mêmes aspirations. Nous créons des expériences de voyage authentiques, sécurisées et enrichissantes dans plus de 80 destinations à travers le monde.</p>
+                        <div class="row gy-2 gx-4 mb-4">
+                            <div class="col-sm-6">
+                                <p class="mb-0"><i class="fa fa-arrow-right text-primary me-2"></i>Plus de 40 000 voyageuses</p>
+                            </div>
+                            <div class="col-sm-6">
+                                <p class="mb-0"><i class="fa fa-arrow-right text-primary me-2"></i>Plus de 80 destinations</p>
+                            </div>
+                            <div class="col-sm-6">
+                                <p class="mb-0"><i class="fa fa-arrow-right text-primary me-2"></i>Communauté de 1 160 000 membres</p>
+                            </div>
+                            <div class="col-sm-6">
+                                <p class="mb-0"><i class="fa fa-arrow-right text-primary me-2"></i>Note moyenne de 4.7/5</p>
+                            </div>
+                            <div class="col-sm-6">
+                                <p class="mb-0"><i class="fa fa-arrow-right text-primary me-2"></i>Guides francophones</p>
+                            </div>
+                            <div class="col-sm-6">
+                                <p class="mb-0"><i class="fa fa-arrow-right text-primary me-2"></i>Assistance 24h/7j</p>
+                            </div>
+                        </div>
+                        <a class="btn btn-primary rounded-pill py-3 px-5 mt-2" href="services.html">Découvrir nos voyages</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- About End -->
+
+        <!-- Mission & Values Start -->
+        <div class="container-fluid bg-light py-5">
+            <div class="container py-5">
+                <div class="mx-auto text-center mb-5" style="max-width: 900px;">
+                    <h5 class="section-title px-3">Notre mission</h5>
+                    <h1 class="mb-4">Pourquoi Copines de Voyage ?</h1>
+                    <p class="mb-0">Nous croyons que chaque femme mérite de vivre des aventures extraordinaires, de découvrir de nouvelles cultures et de créer des souvenirs inoubliables, même en voyageant seule.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="service-content-inner d-flex flex-column align-items-center bg-white border border-primary rounded p-4 text-center h-100">
+                            <div class="service-icon p-4">
+                                <i class="fa fa-heart fa-4x text-primary"></i>
+                            </div>
+                            <div class="service-content">
+                                <h5 class="mb-3">Voyages 100% féminins</h5>
+                                <p class="mb-0">Nous proposons exclusivement des voyages entre femmes pour créer un environnement bienveillant et sécurisé où chaque voyageuse peut s'épanouir pleinement.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="service-content-inner d-flex flex-column align-items-center bg-white border border-primary rounded p-4 text-center h-100">
+                            <div class="service-icon p-4">
+                                <i class="fa fa-users fa-4x text-primary"></i>
+                            </div>
+                            <div class="service-content">
+                                <h5 class="mb-3">Petits groupes</h5>
+                                <p class="mb-0">Nos groupes de 3 à 12 personnes maximum favorisent la convivialité, les échanges authentiques et permettent une expérience de voyage personnalisée.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="service-content-inner d-flex flex-column align-items-center bg-white border border-primary rounded p-4 text-center h-100">
+                            <div class="service-icon p-4">
+                                <i class="fa fa-comments fa-4x text-primary"></i>
+                            </div>
+                            <div class="service-content">
+                                <h5 class="mb-3">Échanges avant le départ</h5>
+                                <p class="mb-0">Notre plateforme vous permet d'échanger avec vos futures copines de voyage avant même de réserver, créant ainsi des liens dès le départ.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="service-content-inner d-flex flex-column align-items-center bg-white border border-primary rounded p-4 text-center h-100">
+                            <div class="service-icon p-4">
+                                <i class="fa fa-globe fa-4x text-primary"></i>
+                            </div>
+                            <div class="service-content">
+                                <h5 class="mb-3">Guides francophones</h5>
+                                <p class="mb-0">Tous nos voyages sont accompagnés par des guides locaux francophones passionnés qui partagent leur connaissance approfondie de la destination.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="service-content-inner d-flex flex-column align-items-center bg-white border border-primary rounded p-4 text-center h-100">
+                            <div class="service-icon p-4">
+                                <i class="fa fa-shield-alt fa-4x text-primary"></i>
+                            </div>
+                            <div class="service-content">
+                                <h5 class="mb-3">Sécurité et confiance</h5>
+                                <p class="mb-0">Votre sécurité est notre priorité. Nous sélectionnons soigneusement nos partenaires locaux et offrons une assistance 24h/7j à destination.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="service-content-inner d-flex flex-column align-items-center bg-white border border-primary rounded p-4 text-center h-100">
+                            <div class="service-icon p-4">
+                                <i class="fa fa-handshake fa-4x text-primary"></i>
+                            </div>
+                            <div class="service-content">
+                                <h5 class="mb-3">Communauté solidaire</h5>
+                                <p class="mb-0">Rejoignez une communauté de plus d'un million de femmes qui partagent la même passion pour le voyage et l'aventure.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Mission & Values End -->
+
+        <!-- Team Start -->
+        <div class="container-fluid py-5">
+            <div class="container py-5">
+                <div class="mx-auto text-center mb-5" style="max-width: 900px;">
+                    <h5 class="section-title px-3">Notre équipe</h5>
+                    <h1 class="mb-4">Rencontrez notre équipe</h1>
+                    <p class="mb-0">Une équipe passionnée et dévouée à votre service pour vous offrir les meilleures expériences de voyage.</p>
+                </div>
+                <div class="row g-4 justify-content-center">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="bg-white rounded p-4 text-center shadow-sm h-100">
+                            <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center mx-auto mb-3" style="width: 120px; height: 120px;">
+                                <i class="fa fa-user fa-4x"></i>
+                            </div>
+                            <h4 class="mb-2">Élodie</h4>
+                            <p class="text-primary mb-3">Fondatrice & Directrice</p>
+                            <p class="mb-0">Passionnée de voyages et entrepreneure dans l'âme, Élodie a créé Copines de Voyage pour permettre à toutes les femmes de réaliser leurs rêves d'aventure.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="bg-white rounded p-4 text-center shadow-sm h-100">
+                            <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center mx-auto mb-3" style="width: 120px; height: 120px;">
+                                <i class="fa fa-user fa-4x"></i>
+                            </div>
+                            <h4 class="mb-2">Samantha</h4>
+                            <p class="text-primary mb-3">Responsable Destinations</p>
+                            <p class="mb-0">Samantha sélectionne avec soin chaque destination et s'assure que tous nos voyages offrent des expériences authentiques et mémorables.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="bg-white rounded p-4 text-center shadow-sm h-100">
+                            <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center mx-auto mb-3" style="width: 120px; height: 120px;">
+                                <i class="fa fa-user fa-4x"></i>
+                            </div>
+                            <h4 class="mb-2">Laurane</h4>
+                            <p class="text-primary mb-3">Conseillère Voyages</p>
+                            <p class="mb-0">Laurane est là pour vous accompagner dans le choix de votre voyage et répondre à toutes vos questions avec bienveillance et professionnalisme.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Team End -->
+
+        <!-- Contact Info Start -->
+        <div class="container-fluid bg-light py-5">
+            <div class="container py-5">
+                <div class="row g-5">
+                    <div class="col-lg-4">
+                        <div class="bg-white rounded p-4 text-center h-100 shadow-sm">
+                            <i class="fa fa-map-marker-alt fa-3x text-primary mb-3"></i>
+                            <h4 class="text-primary mb-3">Notre adresse</h4>
+                            <p class="mb-0">3 Rue des Filles du Calvaire<br>75003 Paris, France</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="bg-white rounded p-4 text-center h-100 shadow-sm">
+                            <i class="fa fa-phone-alt fa-3x text-primary mb-3"></i>
+                            <h4 class="text-primary mb-3">Téléphone</h4>
+                            <p class="mb-0">+33 07 56 83 59 56</p>
+                            <p class="mb-0 small text-muted">De 9h à 18h du lundi au vendredi</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="bg-white rounded p-4 text-center h-100 shadow-sm">
+                            <i class="fa fa-envelope-open fa-3x text-primary mb-3"></i>
+                            <h4 class="text-primary mb-3">Email</h4>
+                            <p class="mb-0">contact@copinesdevoyage.com</p>
+                            <p class="mb-0">info@copinesdevoyage.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Contact Info End -->
+
+        <!-- Subscribe Start -->
+        <div class="container-fluid subscribe py-5">
+            <div class="container text-center py-5">
+                <div class="mx-auto text-center" style="max-width: 900px;">
+                    <h5 class="subscribe-title px-3">Rejoignez-nous</h5>
+                    <h1 class="text-white mb-4">Inscrivez-vous gratuitement</h1>
+                    <p class="text-white mb-5">Bénéficiez de toute l'expérience Copines de Voyage : voir les profils des membres, discuter, offres exclusives, nouveautés, et bien plus encore !
+                    </p>
+                    <div class="position-relative mx-auto">
+                        <input class="form-control border-primary rounded-pill w-100 py-3 ps-4 pe-5" type="email" placeholder="Votre email">
+                        <button type="button" class="btn btn-primary rounded-pill position-absolute top-0 end-0 py-2 px-4 mt-2 me-2">Je m'inscris</button>
+                    </div>
+                    <p class="text-white mt-4 small">Déjà plus de 1 160 000 copines nous font confiance !</p>
+                </div>
+            </div>
+        </div>
+        <!-- Subscribe End -->
+
+        <!-- Footer Start -->
+        <div class="container-fluid footer py-5">
+            <div class="container py-5">
+                <div class="row g-5">
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column">
+                            <h4 class="mb-4 text-white">Contact</h4>
+                            <a href=""><i class="fas fa-phone me-2"></i> (+33) 07 56 83 59 56</a>
+                            <a href=""><i class="fas fa-clock me-2"></i> De 9h à 18h du lundi au vendredi</a>
+                            <a href="contact.html" class="mb-3"><i class="fas fa-envelope me-2"></i> Nous contacter</a>
+                            <div class="d-flex align-items-center">
+                                <i class="fas fa-share fa-2x text-white me-2"></i>
+                                <a class="btn-square btn btn-primary rounded-circle mx-1" href=""><i class="fab fa-facebook-f"></i></a>
+                                <a class="btn-square btn btn-primary rounded-circle mx-1" href=""><i class="fab fa-twitter"></i></a>
+                                <a class="btn-square btn btn-primary rounded-circle mx-1" href=""><i class="fab fa-instagram"></i></a>
+                                <a class="btn-square btn btn-primary rounded-circle mx-1" href=""><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column">
+                            <h4 class="mb-4 text-white">Destinations</h4>
+                            <a href="services.html"><i class="fas fa-angle-right me-2"></i> Toutes nos destinations</a>
+                            <a href=""><i class="fas fa-angle-right me-2"></i> Last Minute</a>
+                            <a href=""><i class="fas fa-angle-right me-2"></i> Nouveautés</a>
+                            <a href=""><i class="fas fa-angle-right me-2"></i> Croisières</a>
+                            <a href=""><i class="fas fa-angle-right me-2"></i> Départs garantis</a>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column">
+                            <h4 class="mb-4 text-white">Infos utiles</h4>
+                            <a href="about.html"><i class="fas fa-angle-right me-2"></i> À propos</a>
+                            <a href=""><i class="fas fa-angle-right me-2"></i> FAQ</a>
+                            <a href=""><i class="fas fa-angle-right me-2"></i> Assurance voyage</a>
+                            <a href=""><i class="fas fa-angle-right me-2"></i> Conditions générales</a>
+                            <a href=""><i class="fas fa-angle-right me-2"></i> Charte de la bonne copine</a>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item">
+                            <h4 class="text-white mb-3">Payments</h4>
+                            <div class="footer-bank-card">
+                                <a href="#" class="text-white me-2"><i class="fab fa-cc-amex fa-2x"></i></a>
+                                <a href="#" class="text-white me-2"><i class="fab fa-cc-visa fa-2x"></i></a>
+                                <a href="#" class="text-white me-2"><i class="fas fa-credit-card fa-2x"></i></a>
+                                <a href="#" class="text-white me-2"><i class="fab fa-cc-mastercard fa-2x"></i></a>
+                                <a href="#" class="text-white me-2"><i class="fab fa-cc-paypal fa-2x"></i></a>
+                                <a href="#" class="text-white"><i class="fab fa-cc-discover fa-2x"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Footer End -->
+        
+        <!-- Copyright Start -->
+        <div class="container-fluid copyright text-body py-4">
+            <div class="container">
+                <div class="row g-4 align-items-center">
+                    <div class="col-md-6 text-center text-md-end mb-md-0">
+                        <i class="fas fa-copyright me-2"></i><a class="text-white" href="index.html">Copines de Voyage</a>, Tous droits réservés.
+                    </div>
+                    <div class="col-md-6 text-center text-md-start">
+                        <span class="text-white">Pourquoi rejoindre les 1 160 000 Copines ?</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Copyright End -->
+
+        <!-- Back to Top -->
+        <a href="#" class="btn btn-primary btn-primary-outline-0 btn-md-square back-to-top"><i class="fa fa-arrow-up"></i></a>   
+
+        
+        <!-- JavaScript Libraries -->
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="lib/easing/easing.min.js"></script>
+        <script src="lib/waypoints/waypoints.min.js"></script>
+        
+
+        <!-- Template Javascript -->
+        <script src="js/main.js"></script>
+    </body>
+
+</html>
